@@ -1,0 +1,249 @@
+.breadcrumb {
+    margin-bottom: 32px;
+    color: #94a3b8;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.breadcrumb span {
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+.breadcrumb span:hover {
+    color: #6366f1;
+}
+
+.breadcrumb .current {
+    color: #0f172a;
+    cursor: default;
+}
+
+.product-details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: flex-start;
+}
+
+/* Gallery Styles */
+.product-gallery {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.main-image-container {
+    position: relative;
+    aspect-ratio: 4/5;
+    background: #f8fafc;
+    border-radius: 40px;
+    overflow: hidden;
+    border: 1px solid #f1f5f9;
+}
+
+.main-image {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 40px;
+    transition: transform 0.3s ease;
+}
+
+.wishlist-float {
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    width: 54px;
+    height: 54px;
+    background: white;
+    color: #94a3b8;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+.wishlist-float:hover {
+    transform: scale(1.1);
+    color: #ec4899;
+}
+
+.wishlist-float.active {
+    color: #ec4899;
+}
+
+.thumbnails-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.thumbnail {
+    aspect-ratio: 1;
+    background: #f8fafc;
+    border-radius: 16px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: all 0.2s ease;
+}
+
+.thumbnail img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    padding: 10px;
+}
+
+.thumbnail.active {
+    border-color: #6366f1;
+    background: white;
+}
+
+/* Info Styles */
+.category-label {
+    display: inline-block;
+    padding: 6px 14px;
+    background: #f5f3ff;
+    color: #6366f1;
+    border-radius: 100px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+}
+
+.product-title-large {
+    font-size: 3rem;
+    line-height: 1.1;
+    margin-bottom: 16px;
+}
+
+.rating-row {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.rating-text {
+    color: #64748b;
+    font-weight: 500;
+}
+
+.price-tag-large {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #6366f1;
+    margin-bottom: 24px;
+}
+
+.description-text {
+    color: #475569;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 32px;
+}
+
+.stock-status {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    margin-bottom: 32px;
+}
+
+.status-indicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.status-indicator.in-stock {
+    background: #10b981;
+}
+
+.status-indicator.out-of-stock {
+    background: #ef4444;
+}
+
+.purchase-controls {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    padding: 6px;
+}
+
+.quantity-selector button {
+    width: 44px;
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+    border-radius: 12px;
+    color: #1e293b;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.quantity-selector span {
+    width: 60px;
+    text-align: center;
+    font-weight: 800;
+    font-size: 1.25rem;
+}
+
+.product-features-mini {
+    display: grid;
+    gap: 16px;
+    padding: 32px 0;
+    border-top: 1px solid #f1f5f9;
+    border-bottom: 1px solid #f1f5f9;
+    margin-bottom: 32px;
+}
+
+.p-feature {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.p-feature svg {
+    color: #6366f1;
+}
+
+@media (max-width: 1024px) {
+    .product-details-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 640px) {
+    .product-title-large {
+        font-size: 2.25rem;
+    }
+
+    .purchase-controls {
+        flex-direction: column;
+    }
+
+    .quantity-selector {
+        justify-content: center;
+    }
+}
